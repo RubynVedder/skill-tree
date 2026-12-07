@@ -3,6 +3,7 @@
 **36 Skills, 8 Äste – jeder Skill erklärt: was er macht, wie man ihn aufruft, mit Beispiel.**
 
 📄 **PDF gratis herunterladen:** [Skill-Tree-Liste.pdf](https://github.com/RubynVedder/skill-tree/raw/main/Skill-Tree-Liste.pdf)
+▶️ **Video (DE/EN, 7:17):** https://youtu.be/qwxWMPvUngY
 📝 Als Text: [Skill-Tree-Liste.md](Skill-Tree-Liste.md)
 
 ## Was ist ein Skill?
