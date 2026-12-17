@@ -110,4 +110,4 @@ Alle Skills mit Erklärung · every skill explained (DE/EN)
 ---
 Ideen, Konzeptionen und Umsetzungen in Zusammenarbeit mit Richel Vedder.
 
-github.com/RubynVedder · YouTube: R&R Vedder AI
+github.com/RubynVedder · YouTube: Rubyn AI
